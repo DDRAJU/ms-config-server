@@ -1,1 +1,10 @@
-test:testing
+server:
+  port: 8081
+
+spring:
+  application:
+    name: test-config
+
+app:
+  message: Hello from User Service
+ 
